@@ -10,5 +10,12 @@
     "enabled": true,
     "schedule": ["before 4am on monday"]
   },
-  "schedule": ["before 4am on tuesday"]
+  "schedule": ["before 4am on tuesday"],
+  "packageRules": [
+    {
+      "groupName": "all npm packages",
+      "matchManagers": ["npm"],
+      "matchFileNames": ["package.json"]
+    }
+  ]
 }
