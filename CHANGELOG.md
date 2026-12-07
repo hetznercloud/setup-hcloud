@@ -1,5 +1,13 @@
 # Changelog
 
+## [v2.0.2](https://github.com/hetznercloud/setup-hcloud/releases/tag/v2.0.2)
+
+[Compare to previous version](https://github.com/hetznercloud/setup-hcloud/compare/v2.0.1...v2.0.2)
+
+### Bug Fixes
+
+- **deps**: update all npm packages (#344) ([e552c40](https://github.com/hetznercloud/setup-hcloud/commit/e552c40db21ddd179e6b00137b55852407e16b07))
+
 ## [v2.0.1](https://github.com/hetznercloud/setup-hcloud/releases/tag/v2.0.1)
 
 [Compare to previous version](https://github.com/hetznercloud/setup-hcloud/compare/v2.0.0...v2.0.1)
